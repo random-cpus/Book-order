@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Store — Online Book Sale &amp; Order Support</title>
+  <meta name="description" content="Order school books, competitive exam books, novels, kids learning books and educational books online from Book Store with fast order support.">
+  <link rel="preload" as="image" href="assets/hero-bookstore.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-note" role="region" aria-label="Store highlights">
+    <p><span aria-hidden="true">📚</span> Online Book Orders • School Books • Exam Books • Kids Books • Fast Store Support</p>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#top" aria-label="Book Store home">
+        <span class="logo-mark" aria-hidden="true">BS</span>
+        <span class="logo-text">Book Store</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#policy">Policies</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn head-btn" href="">Order Now</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="badge">Premium Online Book Store</p>
+          <h1 id="hero-heading">Buy Books Online with Easy Order Support</h1>
+          <p class="hero-lead">
+            Order school books, competitive exam books, novels, kids learning books and educational books from Book Store with quick price and stock confirmation.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-lg" href="">Order Now</a>
+            <a class="btn btn-lg alt" href="#categories">View Categories</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-labelledby="how-to-order-heading">
+          <h2 id="how-to-order-heading">How to Order</h2>
+          <ul class="check-list">
+            <li><span class="check-icon" aria-hidden="true">✓</span> Send book name or photo</li>
+            <li><span class="check-icon" aria-hidden="true">✓</span> Get availability &amp; price</li>
+            <li><span class="check-icon" aria-hidden="true">✓</span> Confirm order details</li>
+            <li><span class="check-icon" aria-hidden="true">✓</span> Get delivery support</li>
+          </ul>
+          <a class="btn btn-block" href="">Send Requirement</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Popular Book Categories -->
+    <section class="section" id="categories" aria-labelledby="categories-heading">
+      <div class="section-head">
+        <h2 id="categories-heading">Popular Book Categories</h2>
+        <p class="section-sub">Choose a category and place your request for latest price, stock availability and delivery details.</p>
+      </div>
+
+      <div class="grid category-grid">
+        <article class="card book-card">
+          <img
+            src="assets/school-books.jpg"
+            alt="Neatly stacked school textbooks and study guides on a wooden desk"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="ribbon">Student Choice</span>
+            <h3>School Books</h3>
+            <p>CBSE, RBSE, NCERT and class-wise book list support for all grades.</p>
+            <p class="price">Price on Request</p>
+            <a class="btn btn-card" href="">Check Availability</a>
+          </div>
+        </article>
+
+        <article class="card book-card">
+          <img
+            src="assets/exam-books.jpg"
+            alt="Competitive exam preparation books and reference guides arranged on a table"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="ribbon">Exam Prep</span>
+            <h3>Competitive Exam Books</h3>
+            <p>Preparation books, practice sets and guides for entrance and government exams.</p>
+            <p class="price">Best Available Price</p>
+            <a class="btn btn-card" href="">Enquire Now</a>
+          </div>
+        </article>
+
+        <article class="card book-card">
+          <img
+            src="assets/novels-books.jpg"
+            alt="Hardcover and paperback novels stacked beside a warm cup of tea"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="ribbon">Readers</span>
+            <h3>Novels &amp; Story Books</h3>
+            <p>Hindi and English novels, story books, classics and curated reading collections.</p>
+            <p class="price">Order Online</p>
+            <a class="btn btn-card" href="">Order Now</a>
+          </div>
+        </article>
+
+        <article class="card book-card">
+          <img
+            src="assets/kids-books.jpg"
+            alt="Colorful illustrated children's picture books and learning activity books"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+          <div class="card-body">
+            <span class="ribbon">Kids Learning</span>
+            <h3>Kids Books</h3>
+            <p>Picture books, activity books, phonics and early learning books for children.</p>
+            <p class="price">In Stock Items</p>
+            <a class="btn btn-card" href="">Buy Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="about-wrap">
+        <div class="about-content">
+          <h2 id="about-heading">About Book Store</h2>
+          <p class="about-lead">
+            Book Store helps students, parents, educators and avid readers find the right books quickly with dedicated online order support and transparent pricing before confirmation.
+          </p>
+          <ul class="feature-list">
+            <li><span aria-hidden="true">✅</span> School, College &amp; Competitive Exam Books</li>
+            <li><span aria-hidden="true">✅</span> Direct Stock &amp; Price Confirmation</li>
+            <li><span aria-hidden="true">✅</span> Fast Response on Every Book List</li>
+            <li><span aria-hidden="true">✅</span> Reliable Packing &amp; Delivery Support</li>
+          </ul>
+          <a class="btn" href="">Contact Store</a>
+        </div>
+
+        <div class="about-media">
+          <img
+            class="about-img"
+            src="assets/about-bookstore.jpg"
+            alt="Welcoming interior of Book Store with organized shelves of books"
+            width="800"
+            height="600"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" id="why" aria-labelledby="why-heading">
+      <div class="section-head">
+        <h2 id="why-heading">Why Choose Book Store?</h2>
+        <p class="section-sub">A simple and reliable way to order books online.</p>
+      </div>
+
+      <div class="grid why-grid">
+        <article class="card why-card">
+          <span class="why-icon" aria-hidden="true">📚</span>
+          <h3>Wide Book Range</h3>
+          <p>School sets, competitive exam guides, novels and children’s books available in one place.</p>
+        </article>
+
+        <article class="card why-card">
+          <span class="why-icon" aria-hidden="true">⚡</span>
+          <h3>Fast Response</h3>
+          <p>Quick updates on stock availability, latest editions and exact pricing for your list.</p>
+        </article>
+
+        <article class="card why-card">
+          <span class="why-icon" aria-hidden="true">💬</span>
+          <h3>Easy Order Process</h3>
+          <p>Just send the book name, author or photo — no complicated checkout steps needed.</p>
+        </article>
+
+        <article class="card why-card">
+          <span class="why-icon" aria-hidden="true">🧾</span>
+          <h3>Clear Details</h3>
+          <p>All pricing, availability and delivery details are shared clearly before you confirm.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Mid-Page CTA Banner -->
+    <section class="section" aria-labelledby="cta-banner-heading">
+      <div class="cta-banner">
+        <h2 id="cta-banner-heading">Looking for a Specific Book?</h2>
+        <p>Send the book name, author, class, board, exam name or a photo of your book list and get quick support.</p>
+        <a class="btn btn-lg" href="">Send Book Requirement</a>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <p class="section-sub">Common questions about ordering books from Book Store.</p>
+      </div>
+
+      <div class="grid faq-grid">
+        <article class="faq-item">
+          <h3>How can I order books?</h3>
+          <p>Click any Order Now button and share the book name, author name, class or a photo of your book list.</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Can I check price first?</h3>
+          <p>Yes, price and stock availability are shared clearly before your order is confirmed.</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Do you provide school books?</h3>
+          <p>Yes, share your class, board and school book list for complete availability support.</p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Is delivery available?</h3>
+          <p>Delivery availability and charges depend on your location, order value and courier service.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <h2 id="contact-heading">Contact &amp; Order Support</h2>
+        <p class="section-sub">Reach out directly for book availability, bulk school lists or order status.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card contact-card">
+          <h3>Store Details</h3>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>Store Name</dt>
+              <dd>Book Store</dd>
+            </div>
+            <div class="info-row">
+              <dt>Support Hours</dt>
+              <dd>Mon – Sat, 10:00 AM – 8:00 PM</dd>
+            </div>
+            <div class="info-row">
+              <dt>Order Mode</dt>
+              <dd>Online Book Enquiry &amp; Direct Support</dd>
+            </div>
+            <div class="info-row">
+              <dt>Quick Action</dt>
+              <dd><a class="inline-link" href="">Order Now</a></dd>
+            </div>
+          </dl>
+          <a class="btn btn-block" href="">Order Now</a>
+        </div>
+
+        <div class="card contact-card">
+          <h3>Order Details to Send</h3>
+          <ul class="checklist-plain">
+            <li><span aria-hidden="true">📌</span> Book Name / Photo</li>
+            <li><span aria-hidden="true">📌</span> Class / Board / Exam</li>
+            <li><span aria-hidden="true">📌</span> Quantity</li>
+            <li><span aria-hidden="true">📌</span> City &amp; Delivery Location</li>
+            <li><span aria-hidden="true">📌</span> Contact Number</li>
+          </ul>
+          <div class="notice">
+            <strong>Fast Confirmation:</strong> Share your list or book photo using any Order Now button to receive current stock and pricing details.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Policies -->
+    <section class="section" id="policy" aria-labelledby="policy-heading">
+      <div class="card policy-card">
+        <h2 id="policy-heading">Store Policies</h2>
+
+        <div class="policy-grid">
+          <div class="policy-block">
+            <h3>Privacy Policy</h3>
+            <p>Customer contact details and order lists shared with Book Store are used solely to check availability, share pricing and fulfill requested deliveries.</p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Terms &amp; Conditions</h3>
+            <p>All book prices and edition availability are confirmed at the time of enquiry prior to final order placement.</p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Shipping Policy</h3>
+            <p>Shipping charges and delivery timelines depend on customer location, book weight, order quantity and courier availability.</p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Return &amp; Refund Policy</h3>
+            <p>Returns or refunds apply only to wrong, damaged or unavailable items after order review. Used or written-on books are not eligible.</p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Cancellation Policy</h3>
+            <p>Orders may be cancelled prior to dispatch. Once dispatched, cancellation may not be available or courier charges may apply.</p>
+          </div>
+
+          <div class="policy-block">
+            <h3>Contact for Support</h3>
+            <p>For order updates, assistance or policy queries, please reach out through our Order Now support channel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-title">Book Store</p>
+      <p>Online Book Sale &amp; Order Support</p>
+      <p>School Books • Competitive Exam Books • Novels • Kids Books</p>
+      <p class="footer-links">
+        Direct Support: <a class="footer-accent-link" href="">Order Now</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Fixed Floating Bottom CTA -->
+  <a class="fixed-cta" href="">
+    <span aria-hidden="true">📚</span>
+    <span>Order Now</span>
+  </a>
+</body>
+</html>
